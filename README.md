@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f3460,100:00d9ff&height=200&section=header&text=Emanuel%20Borges%20Moraes&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Back-end%20Developer%20%7C%20Python%20%E2%80%A2%20FastAPI%20%E2%80%A2%20Automa%C3%A7%C3%A3o%20%E2%80%A2%20IA&descAlignY=58&descSize=16" width="100%"/>
 
-<img src="./assets/avatar-hex.png" alt="Avatar de Emanuel Borges Moraes" width="230"/>
-
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=600&lines=%3E+Estagi%C3%A1rio+de+Desenvolvimento+na+ATI-TO;%3E+Python+%7C+FastAPI+%7C+PostgreSQL+%7C+Docker;%3E+Automa%C3%A7%C3%A3o%2C+Web+Scraping+e+APIs+REST;%3E+Explorando+LLMs+locais+e+Agentes+de+IA" alt="Typing SVG" /></a>
 
 <br/>
